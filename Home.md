@@ -1,11 +1,11 @@
 Screenshots of National Parks Project
 
 Main View
-![MainView](NationalParks/screenshots/Main.png)
+![MainView](https://raw.github.com/MattyMckee/NationalParks/screenshots/Main.png)
 
 
 Edit Mode
-![Edit Mode](NationalParks/screenshots/EditMode.png)
+![Edit Mode](https://raw.github.com/MattyMckee/NationalParks/screenshots/EditMode.png)
 
 After Deletion
-![After Deletion](NationalParks/screenshots/Deleted.png)
+![After Deletion](https://raw.github.com/MattyMckee/NationalParks/screenshots/Deleted.png)
